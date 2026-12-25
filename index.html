@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+ <!--
+   処理: 3D canvas、飾り選択、操作案内、保存番号、印刷DOMを配置し、app.mjsを起動する。
+   Three.js r186 is included in assets/three/.
+   Copyright 2010-2026 Three.js Authors
+   Licensed under the MIT License. See the project README.md for the license text.
+ -->
+ <html lang="ja">
+  <head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>&#127876;クリスマスツリー&#127876;</title>
+   <link rel="stylesheet" href="./assets/css/style.css">
+ </head>
+  <body>
+    <!-- Three.jsの描画面と印刷用に生成する静止画像。 -->
+    <div id="app">
+        <canvas id="mainCanvas"></canvas>
+        <img id="printImage" alt="クリスマスツリーの印刷画像">
+        <header id="printHeader" aria-label="印刷ヘッダー">
+            <time id="printDate"></time>
+        </header>
+    </div>
+    <!-- 選択中の飾りは保持され、葉をクリックすると同じ種類を配置できる。 -->
+    <div id="controlsPanel">
+        <div id="decorationMenu" role="group" aria-label="飾りを選択">
+            <div id="decorationChoices" role="group" aria-label="飾り">
+                <button type="button" data-decoration="ball" aria-pressed="true">ボール</button>
+                <button type="button" data-decoration="star" aria-pressed="false">星</button>
+                <button type="button" data-decoration="snowflake" aria-pressed="false">雪の結晶</button>
+                <button type="button" data-decoration="gift" aria-pressed="false">プレゼント</button>
+                <button type="button" data-decoration="candyCane" aria-pressed="false">キャンディケイン</button>
+                <button type="button" data-decoration="wreath" aria-pressed="false">リース</button>
+                <button type="button" data-decoration="bell" aria-pressed="false">ベル</button>
+                <button type="button" data-decoration="stocking" aria-pressed="false">靴下</button>
+                <button type="button" id="nightButton" aria-pressed="true" hidden>夜</button>
+            </div>
+            <button type="button" id="printButton" hidden>印刷</button>
+        </div>
+        <aside id="operationGuide" aria-label="操作方法">
+            <strong>操作方法</strong>
+            <ul>
+                <li>W / S：ズーム</li>
+                <li>A / D：回転</li>
+                <li>Delete：追加した飾りを全削除</li>
+                <li>飾りは自動保存</li>
+                <li id="savedStateKeyInstruction" hidden>M：呼び出し・初期化</li>
+                <li id="nightKeyInstruction" hidden>L：昼夜切替</li>
+                <li>飾りを選び、葉をクリックして配置</li>
+                <li id="printKeyInstruction" hidden>P：印刷</li>
+            </ul>
+        </aside>
+    </div>
+    <aside id="savedStatePanel" aria-label="保存番号とメッセージ" hidden>
+        <span id="savedStateCode" aria-live="polite" hidden></span>
+        <span id="decorationStatus" role="status" aria-live="polite" hidden></span>
+        <form id="savedStateForm" hidden>
+            <label for="savedStateCodeInput">保存番号（6桁）</label>
+            <input
+                id="savedStateCodeInput"
+                name="saveCode"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]{6}"
+                maxlength="6"
+                autocomplete="off"
+                required
+            >
+            <button type="submit">呼び出す</button>
+            <button type="button" id="resetSavedStateButton">初期化（新番号）</button>
+        </form>
+    </aside>
+    <script src="./assets/app.mjs" type="module"></script>
+ </body>
+ 
+ </html>

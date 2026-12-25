@@ -1,0 +1,313 @@
+{
+  "camera": {
+    "fov": 75,
+    "near": 0.1,
+    "far": 1000,
+    "homePosition": [0, 7.5, 11],
+    "homeTarget": [0, 5, 0],
+    "printPosition": [0, 5, 13],
+    "printTarget": [0, 3, 0],
+    "printFov": 70,
+    "minimumTreeClearance": 2,
+    "maximumFloorRadiusMultiplier": 1.8
+  },
+  "background": {
+    "day": "lightcyan",
+    "night": "steelblue"
+  },
+  "tree": {
+    "trunk": {
+      "radiusTop": 0.5,
+      "radiusBottom": 1,
+      "height": 4,
+      "color": "#8b4513"
+    },
+    "leafColor": "#228b22",
+    "leafSegments": 64,
+    "leaves": [
+      { "radius": 2, "height": 2, "y": 8 },
+      { "radius": 3, "height": 3, "y": 6 },
+      { "radius": 3.5, "height": 4, "y": 4 }
+    ],
+    "topStar": {
+      "outerRadius": 1,
+      "innerRadius": 0.5,
+      "depth": 0.42,
+      "y": 9.5,
+      "color": "#ffd21f",
+      "metalness": 0.55,
+      "roughness": 0.3
+    }
+  },
+  "floor": {
+    "radius": 12,
+    "topY": -2.005,
+    "brick": {
+      "colors": ["#9e4938", "#b85c46", "#8e3f32", "#c16a50"],
+      "width": 1,
+      "height": 0.16,
+      "depth": 0.5,
+      "gap": 0.035,
+      "baseColor": "#000000",
+      "baseSegments": 64,
+      "baseOffset": 0.01
+    }
+  },
+  "floorText": {
+    "font": "bold 190px \"Times New Roman\", Times, serif",
+    "fontSize": 190,
+    "maxWidthRatio": 0.88,
+    "canvasWidth": 1024,
+    "canvasHeight": 256,
+    "outlineWidth": 12,
+    "outlineColor": "#ffffff",
+    "scale": 0.005,
+    "y": -1.985,
+    "radiusOffset": 0.5,
+    "items": [
+      { "text": "Merry", "radius": 3.85, "color": "#b52323" },
+      { "text": "Xmas", "radius": 5.1, "color": "#b52323" }
+    ]
+  },
+  "house": {
+    "wall": { "size": [1.2, 0.9, 1], "color": "#f5deb3", "y": 0.45 },
+    "roof": { "radius": 1, "height": 0.8, "sides": 4, "color": "#8b0000", "y": 1.3, "rotationY": 0.7853981633974483 },
+    "chimney": { "size": [0.15, 0.4, 0.15], "color": "#a9a9a9", "position": [0.3, 1.4, -0.2] },
+    "door": { "size": [0.3, 0.5, 0.02], "color": "#5c4033", "position": [0, 0.25, 0.51] },
+    "window": {
+      "size": [0.2, 0.2, 0.02],
+      "color": "#ffe4b5",
+      "emissive": "#ffaa00",
+      "emissiveIntensity": 0.5,
+      "x": 0.61,
+      "y": 0.5,
+      "rotationY": 1.5707963267948966
+    },
+    "scale": [3.4, 3.15, 3.4],
+    "radiusComponents": [7, 2.8],
+    "angleDegrees": 170,
+    "rotationY": -0.5235987755982988
+  },
+  "floorGiftBoxes": {
+    "variants": [
+      { "boxColor": "#ffd700", "ribbonColor": "#ff0033" },
+      { "boxColor": "#1e90ff", "ribbonColor": "#ffd700" },
+      { "boxColor": "#e14c4c", "ribbonColor": "#ffffff" },
+      { "boxColor": "#9932cc", "ribbonColor": "#ffd700" }
+    ],
+    "sizeRange": [0.6, 1.05],
+    "behindTreeCountRange": [3, 8],
+    "houseFrontCountRange": [0, 2],
+    "houseFrontPositions": [
+      [-10, 3.2],
+      [-8.5, 4.2],
+      [-10, 4.2]
+    ],
+    "houseClearance": 0.15,
+    "leafClearance": 0.2
+  },
+  "santa": {
+    "scale": [0.8, 1, 0.8],
+    "position": [4.5, 0.2435, 1.35],
+    "colors": {
+      "red": "#c91532",
+      "white": "#ffffff",
+      "skin": "#ffc49b",
+      "black": "#222222",
+      "gold": "#ffd700"
+    },
+    "geometry": {
+      "sphereSegments": [24, 24],
+      "body": { "radius": 0.65, "position": [0, 0.8, 0], "scale": [1, 1.25, 0.8] },
+      "head": { "radius": 0.4, "position": [0, 1.85, 0.05] },
+      "eye": { "radius": 0.045, "y": 1.92, "z": 0.41, "x": [-0.14, 0.14] },
+      "nose": { "radius": 0.09, "position": [0, 1.79, 0.43], "scale": [1, 0.8, 0.8] },
+      "beard": { "radius": 0.29, "position": [0, 1.57, 0.28], "scale": [1.1, 0.85, 0.7] },
+      "mustache": { "radius": 0.17, "x": 0.14, "y": 1.68, "z": 0.43, "scale": [1.2, 0.65, 0.6], "rotationZ": 0.2 },
+      "hatBrim": { "radius": 0.44, "height": 0.13, "y": 2.2, "segments": 24 },
+      "hat": { "radius": 0.34, "height": 0.65, "position": [0, 2.55, 0], "rotationZ": -0.12, "segments": 24 },
+      "hatPom": { "radius": 0.12, "position": [-0.08, 2.88, 0] },
+      "buckle": { "size": [0.19, 0.17, 0.06], "position": [0, 0.65, 0.39] },
+      "leg": { "radiusTop": 0.15, "radiusBottom": 0.17, "height": 0.42, "x": [-0.3, 0.3], "y": 0.1, "segments": 16 },
+      "shoe": { "radius": 0.19, "y": -0.12, "z": 0.12, "scale": [1.2, 0.65, 1.5] },
+      "arm": { "x": 0.53, "y": 1.45 },
+      "sleeve": { "radiusTop": 0.13, "radiusBottom": 0.17, "height": 0.48, "y": -0.24, "segments": 16 },
+      "cuff": { "radius": 0.14, "height": 0.12, "y": -0.46, "segments": 16 },
+      "hand": { "radius": 0.15, "y": -0.58 }
+    }
+  },
+  "clockTower": {
+    "position": [4.5, 0, -2.5],
+    "pole": { "radiusTop": 0.18, "radiusBottom": 0.25, "height": 4.9, "z": -0.1, "segments": 24, "color": "#49301f" },
+    "base": { "radiusTop": 0.45, "radiusBottom": 0.55, "height": 0.25, "y": 0.15, "segments": 32, "color": "#5b3826" },
+    "frame": { "radius": 1.15, "depth": 0.4, "segments": 48, "y": 4.9, "color": "#403024" },
+    "rim": { "radius": 1.03, "tube": 0.09, "segments": [16, 48], "y": 4.9, "z": 0.29, "color": "#ffd700" },
+    "face": { "radius": 0.96, "segments": 48, "y": 4.9, "z": 0.21, "color": "#fff4d6" },
+    "mark": { "count": 12, "size": [0.06, 0.13, 0.03], "radius": 0.79, "z": 0.3, "color": "#302015" },
+    "hourHand": { "size": [0.09, 0.7, 0.035], "y": 4.9, "z": 0.33, "offsetY": 0.29, "color": "#302015" },
+    "minuteHand": { "size": [0.06, 0.6, 0.035], "y": 4.9, "z": 0.35, "offsetY": 0.42, "color": "#302015" },
+    "center": { "radius": 0.09, "segments": [16, 16], "y": 4.9, "z": 0.38, "color": "#ffd700" }
+  },
+  "snowfall": {
+    "layers": [
+      { "count": 600, "size": 0.06, "opacity": 0.55, "speedMultiplier": 0.7 },
+      { "count": 400, "size": 0.12, "opacity": 0.78, "speedMultiplier": 1 },
+      { "count": 200, "size": 0.22, "opacity": 0.96, "speedMultiplier": 1.3 }
+    ],
+    "height": 10,
+    "color": "whitesmoke",
+    "windProbability": 0.5,
+    "speedY": [0.02, 0.02],
+    "windX": [0.008, 0.006],
+    "windZ": [-0.003, 0.006],
+    "swingSpeed": [0.03, 0.03],
+    "swingAmplitude": 0.012,
+    "driftAmplitude": 0.006
+  },
+  "decorations": {
+    "limits": {
+      "totalObjects": 50,
+      "perType": 20
+    },
+    "colors": ["#ff3333", "#ffd700", "#3399ff", "#ffffff", "#ff66aa", "#66dd88", "#00ac9a", "#eb6ea0"],
+    "sizes": [0.18, 0.22, 0.26, 0.2, 0.24],
+    "metalness": 0.15,
+    "roughness": 0.3,
+    "ball": {
+      "metalness": 0.35,
+      "roughness": 0.3,
+      "segments": [16, 12],
+      "capColor": "#d4af37",
+      "capRadiusRatio": 0.26,
+      "loopRadiusRatio": 0.17,
+      "stripeColor": "#f5d76e",
+      "stripeRadiusRatio": 0.72,
+      "stripeTubeRadiusRatio": 0.035,
+      "clearanceRatio": 1.35
+    },
+    "star": {
+      "pointCount": 5,
+      "innerRadiusRatio": 0.45,
+      "depthRatio": 0.25,
+      "accentColor": "#fff0a8",
+      "centerRadiusRatio": 0.22,
+      "loopRadiusRatio": 0.14,
+      "clearanceRatio": 1.25
+    },
+    "snowflake": {
+      "colors": ["#87cefa", "#ffffff", "#b0e0e6", "#dbeafe"],
+      "armCount": 3,
+      "armWidthRatio": 0.16,
+      "branchColor": "#e6f7ff",
+      "branchWidthRatio": 0.13,
+      "branchLengthRatio": 0.65,
+      "centerRadiusRatio": 0.24,
+      "clearanceRatio": 1.1
+    },
+    "gift": {
+      "ribbonColor": "#fff0a8",
+      "bowColor": "#c91532",
+      "bowLoopRadiusRatio": 0.25,
+      "bowTubeRadiusRatio": 0.07,
+      "bowKnotRadiusRatio": 0.12,
+      "giftSizeRatio": [1.5, 1.5, 1.1],
+      "ribbonWidthRatio": 0.2,
+      "ribbonDepthRatio": 1.13,
+      "verticalRibbonHeightRatio": 1.53,
+      "ribbonHorizontalWidthRatio": 1.53,
+      "ribbonMetalness": 0.2,
+      "ribbonRoughness": 0.35,
+      "clearanceRatio": 1.25
+    },
+    "bell": {
+      "referenceRadius": 0.12,
+      "bodyRadius": 0.12,
+      "bodyHeight": 0.18,
+      "bodyY": 0.05,
+      "rimRadius": 0.11,
+      "rimTubeRadius": 0.015,
+      "rimY": -0.04,
+      "segments": 16,
+      "rimSegments": [8, 16],
+      "trimColor": "#ffd700",
+      "trimTubeRadius": 0.018,
+      "loopRadius": 0.06,
+      "emblemRadius": 0.03,
+      "clapperRadius": 0.03,
+      "clapperY": -0.05,
+      "clapperSegments": [8, 8],
+      "clapperColor": "#ffd700",
+      "clearanceRadiusRatio": 1.3,
+      "maxTiltRadians": 0.2
+    },
+    "candyCane": {
+      "points": [[0, 0, 0], [0, 1.5, 0], [-0.25, 2, 0], [-0.6, 1.75, 0]],
+      "shapeScaleRatio": 1.5,
+      "tubeRadiusRatio": 0.15,
+      "tubularSegments": 20,
+      "radialSegments": 8,
+      "stripeBaseColor": "#fff8e8",
+      "stripeAccentColor": "#e31837",
+      "stripeCount": 4,
+      "stripeTurns": 1,
+      "clearanceRadiusRatio": 2
+    },
+    "wreath": {
+      "ringScaleRatio": 1.5,
+      "ringTubeRadiusRatio": 0.3,
+      "ringTubularSegments": 96,
+      "ringRadialSegments": 12,
+      "ringColor": "#14532d",
+      "foliageCount": 16,
+      "foliageColor": "#0b6623",
+      "foliageRadiusRatio": 0.12,
+      "foliageLengthRatio": 0.5,
+      "berryColor": "#ff0000",
+      "berryRadiusRatio": 0.22,
+      "berrySegments": [16, 16],
+      "berries": [[0.38, 1.05, 0.25], [0.68, 0.9, 0.25], [0.88, 0.62, 0.25]],
+      "bowPosition": [0, 1.08, 0.25],
+      "clearanceRadiusRatio": 2.4
+    },
+    "stocking": {
+      "referenceSize": 0.22,
+      "silhouetteWidth": 0.34,
+      "thicknessWidthRatio": 0.3333333333,
+      "bodyBevelThicknessRatio": 0.16,
+      "bodyBevelSize": 0.09,
+      "bevelSegments": 8,
+      "bodyColor": "#00ac9a",
+      "cuffSize": [0.32, 0.1],
+      "cuffX": 0,
+      "cuffY": 0.13,
+      "cuffZ": 0.004,
+      "cuffWallThickness": 0.018,
+      "cuffColor": "#eb6ea0",
+      "cuffColors": ["#ffd700", "#ff3333", "#ffffff", "#3399ff", "#00ac9a", "#eb6ea0", "#eb6ea0", "#00ac9a"],
+      "cuffFoldWidthRatio": 0.98,
+      "cuffFoldHeight": 0.022,
+      "cuffFoldDepth": 0.006,
+      "cuffFoldInset": 0.001,
+      "cuffFoldColor": "#f28caf",
+      "cuffFoldColors": ["#ffe680", "#ff7777", "#ffffff", "#88ccff", "#52cabb", "#f28caf", "#f28caf", "#52cabb"],
+      "cuffSeamHeight": 0.003,
+      "cuffSeamOffset": 0.001,
+      "cuffSeamColor": "#ce5c82",
+      "cuffSeamColors": ["#b38b00", "#a61f1f", "#dddddd", "#2469a8", "#087a70", "#ce5c82", "#ce5c82", "#087a70"],
+      "clearanceRadiusRatio": 1.8
+    }
+  },
+  "lighting": {
+    "ambientColor": "#ffffff",
+    "ambientIntensity": 0.5,
+    "directionalColor": "#ffffff",
+    "directionalIntensity": 1.5,
+    "directionalPosition": [5, 10, 7]
+  },
+  "controls": {
+    "moveStep": 0.2,
+    "rotateStepDegrees": 5,
+    "decorationLevelStep": 0.22,
+    "decorationCollisionGap": 0.04
+  }
+}
